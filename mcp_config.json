@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "geoaipilot": {
+      "serverUrl": "https://mcp.geoaipilot.com/mcp"
+    }
+  }
+}

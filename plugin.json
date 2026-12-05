@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "geoaipilot",
+  "displayName": "GEOAIPilot",
+  "version": "1.0.0",
+  "description": "Check how readable a public website is to AI and search crawlers: a readiness audit and a crawler access check. Read-only, no sign-in.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "GEOAIPilot by Secular Labs",
+    "email": "geoaipilot@secularlabs.co",
+    "url": "https://geoaipilot.com"
+  },
+  "homepage": "https://geoaipilot.com/connector",
+  "keywords": [
+    "geo",
+    "seo",
+    "ai-crawlers",
+    "robots-txt",
+    "website-audit"
+  ],
+  "suggestedPrompts": [
+    "Audit example.com with GEOAIPilot and tell me the three fixes to do first.",
+    "Use GEOAIPilot to check whether AI crawlers can reach example.com.",
+    "Audit example.com with GEOAIPilot and explain the failed checks for my web developer."
+  ]
+}
