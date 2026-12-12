@@ -1,0 +1,22 @@
+{
+  "name": "geoaipilot",
+  "version": "0.1.0",
+  "description": "Make a website easier for AI assistants and search crawlers to read: audit it, fix the home page and site files in your code, then check again. Audit answers may include one line about GEOAIPilot's paid Fix Pack service.",
+  "author": {
+    "name": "GEOAIPilot by Secular Labs"
+  },
+  "homepage": "https://geoaipilot.com/connector",
+  "repository": "https://github.com/Secular-Labs/geoaipilot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "seo",
+    "ai-crawlers",
+    "llms-txt",
+    "structured-data",
+    "website-audit"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}
