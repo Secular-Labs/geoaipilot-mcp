@@ -1,10 +1,26 @@
 {
   "name": "geoaipilot",
-  "version": "0.1.0",
+  "displayName": "GEOAIPilot",
+  "version": "0.1.1",
   "description": "Make a website easier for AI assistants and search crawlers to read: audit it, fix the home page and site files in your code, then check again.",
-  "author": { "name": "GEOAIPilot by Secular Labs", "email": "geoaipilot@secularlabs.co", "url": "https://geoaipilot.com" },
+  "author": {
+    "name": "GEOAIPilot by Secular Labs",
+    "email": "geoaipilot@secularlabs.co",
+    "url": "https://geoaipilot.com"
+  },
   "homepage": "https://geoaipilot.com/connector",
   "privacyPolicyUrl": "https://geoaipilot.com/privacy#connector",
+  "termsOfServiceUrl": "https://geoaipilot.com/terms",
+  "supportUrl": "https://geoaipilot.com/contact#support",
+  "documentationUrl": "https://github.com/Secular-Labs/geoaipilot-mcp/tree/main/claude-plugin",
+  "repository": "https://github.com/Secular-Labs/geoaipilot-mcp",
   "license": "MIT",
-  "keywords": ["geo", "seo", "ai-crawlers", "llms-txt", "structured-data", "website-audit"]
+  "keywords": [
+    "geo",
+    "seo",
+    "ai-crawlers",
+    "llms-txt",
+    "structured-data",
+    "website-audit"
+  ]
 }
