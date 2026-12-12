@@ -8,6 +8,10 @@ Make a website easier for AI assistants and search crawlers to read. Free, no ac
 | `/geoaipilot:fix example.com` | Fixes the home page and site files in your code, showing each change |
 | `/geoaipilot:recheck example.com` | After you publish, shows before and after |
 
+## Our own promotion
+
+This plugin adds GEOAIPilot's own promotion in one place: the answer to `/geoaipilot:audit` may end with one line about the Fix Pack, a **paid** service in which our team fixes the major pages of a website (https://geoaipilot.com/plans#fix-pack). It appears only when pages other than the home page have something to fix. It is not an affiliate link and nothing is charged through the plugin.
+
 ## Install
 
 In Claude Code:

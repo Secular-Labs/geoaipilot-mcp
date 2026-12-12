@@ -1,8 +1,8 @@
 {
   "name": "geoaipilot",
   "displayName": "GEOAIPilot",
-  "version": "0.1.1",
-  "description": "Make a website easier for AI assistants and search crawlers to read: audit it, fix the home page and site files in your code, then check again.",
+  "version": "0.1.2",
+  "description": "Make a website easier for AI assistants and search crawlers to read: audit it, fix the home page and site files in your code, then check again. Audit answers may include one line about GEOAIPilot's paid Fix Pack service.",
   "author": {
     "name": "GEOAIPilot by Secular Labs",
     "email": "geoaipilot@secularlabs.co",
