@@ -7,11 +7,19 @@ Check how readable a public website is to AI and search crawlers.
 | Tool | What it does |
 |---|---|
 | `audit_website(url)` | AI-readiness score, the evidence behind the top fixes and a report link |
+| `score_other_pages(url)` | Scores up to 25 pages of the website, weakest first, with the number of things to fix on each |
 | `check_ai_crawlers(url)` | What robots.txt says to AI and search crawlers, and how the page answers requests sent under AI crawler names |
 
-Both tools are read-only. No sign-in or API key.
+All tools are read-only. No sign-in or API key.
 
-## Install
+## Claude Code plugin
+
+Audit a website, fix the home page and site files in your code, then check again. See [claude-plugin](claude-plugin/README.md).
+
+    /plugin marketplace add Secular-Labs/geoaipilot-mcp
+    /plugin install geoaipilot@geoaipilot
+
+## Antigravity
 
     agy plugin install https://github.com/Secular-Labs/geoaipilot-mcp
 

@@ -1,0 +1,8 @@
+{
+  "name": "geoaipilot",
+  "owner": { "name": "GEOAIPilot by Secular Labs", "email": "geoaipilot@secularlabs.co" },
+  "description": "GEOAIPilot plugins: make websites easier for AI assistants and search crawlers to read.",
+  "plugins": [
+    { "name": "geoaipilot", "source": "./claude-plugin", "description": "Audit a website, fix the home page and site files in your code, then check again." }
+  ]
+}
