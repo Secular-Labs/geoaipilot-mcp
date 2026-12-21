@@ -1,6 +1,10 @@
 # GEOAIPilot
 
-Check how readable a public website is to AI and search crawlers.
+GEOAIPilot.com is a free Generative Engine Optimization (GEO) check from Secular Labs. It shows how readable a public website is to AI assistants such as ChatGPT, Claude, Gemini and Perplexity, and to search crawlers.
+
+- Website: https://geoaipilot.com
+- MCP server: `https://mcp.geoaipilot.com/mcp` (Streamable HTTP, no sign-in)
+- Browser add-ons, WordPress plugin and Wix app: https://geoaipilot.com/connector
 
 ## Tools
 
