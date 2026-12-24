@@ -37,6 +37,10 @@ Audit a website, fix the home page and site files in your code, then check again
 It checks readability and access; it does not measure how often AI assistants mention a website.
 Only public websites can be checked, rate limits apply and a result may be reused for up to ten minutes.
 
+## Licence
+
+The files in this repository are under the [MIT licence](LICENSE). It does not cover the hosted service or the GEOAIPilot name and logo. Use of the service is under its [terms](https://geoaipilot.com/terms).
+
 ## Links
 
 [About](https://geoaipilot.com/connector) · [Privacy](https://geoaipilot.com/privacy#connector) · [Terms](https://geoaipilot.com/terms) · [Support](https://geoaipilot.com/contact#support)
