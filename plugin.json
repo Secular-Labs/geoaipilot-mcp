@@ -11,6 +11,7 @@
     "url": "https://geoaipilot.com"
   },
   "homepage": "https://geoaipilot.com/connector",
+  "license": "MIT",
   "keywords": [
     "geo",
     "seo",
